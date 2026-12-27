@@ -1,0 +1,27 @@
+CREATE DATABASE IF NOT EXISTS bloodconnect;
+USE bloodconnect;
+
+CREATE TABLE IF NOT EXISTS donors (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    age INT NOT NULL,
+    blood_group VARCHAR(5) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    email VARCHAR(120),
+    city VARCHAR(80) NOT NULL,
+    state VARCHAR(80) NOT NULL,
+    available BOOLEAN DEFAULT TRUE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS blood_requests (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    patient_name VARCHAR(100) NOT NULL,
+    blood_group VARCHAR(5) NOT NULL,
+    units INT NOT NULL,
+    hospital VARCHAR(150) NOT NULL,
+    city VARCHAR(80) NOT NULL,
+    contact VARCHAR(20) NOT NULL,
+    urgency VARCHAR(30) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}BloodConnect{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><header><a class="brand" href="/">🩸 BloodConnect</a><nav><a href="/">Home</a><a href="/search">Find Donors</a><a href="/register">Become a Donor</a><a href="/request-blood">Emergency Request</a></nav></header>
+<main>{% with messages = get_flashed_messages() %}{% if messages %}<div class="notice">{% for message in messages %}<p>{{ message }}</p>{% endfor %}</div>{% endif %}{% endwith %}{% block content %}{% endblock %}</main>
+<footer>BloodConnect · Student project prototype</footer></body></html>
