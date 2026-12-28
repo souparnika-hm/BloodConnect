@@ -1,4 +1,15 @@
 BLOODCONNECT - STUDENT PROJECT
+BloodConnect – Smart Blood Donor and Emergency Blood Matching System
+
+Live Website
+
+https://bloodconnect-rzsh.onrender.com
+
+Note: Anyone can access the live website using the link above.
+
+Run Locally
+
+To run this project on your own computer, follow the installation instructions below.
 
 1. Install Python 3 and MySQL Server + MySQL Workbench.
 2. Open this folder in VS Code.
